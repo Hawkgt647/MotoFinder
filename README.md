@@ -1,0 +1,3 @@
+MotoFinder USA — free hobby prototype
+Open index.html in a browser. To obtain a persistent HTTPS address, upload index.html to a static hosting service such as GitHub Pages (free public repository). In Safari, open that hosted address and choose Share > Add to Home Screen. No credentials or paid services are included.
+Search links use Google site searches and selected native marketplace searches. They are not live aggregated results, may omit listings, and are not guaranteed nationwide. Add individual listings manually to rank by ZIP centroid distance using Zippopotam.us. Browser storage is local to the device. CSV export is available. No automated scraping, scheduled alerts, or server is included. External services and iPhone behavior have not been live tested.
